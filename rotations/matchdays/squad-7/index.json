@@ -1,0 +1,130 @@
+{
+  "team": "Team",
+  "players": [
+    "player1",
+    "player2",
+    "player3",
+    "player4",
+    "player5",
+    "player6",
+    "player7"
+  ],
+  "quarterMinutes": 10,
+  "positions": [
+    "Goalkeeper",
+    "Defender",
+    "Left Midfield",
+    "Right Midfield",
+    "Forward"
+  ],
+  "matchdays": [
+    {
+      "matchday": 1,
+      "file": "matchday-01.json"
+    },
+    {
+      "matchday": 2,
+      "file": "matchday-02.json"
+    },
+    {
+      "matchday": 3,
+      "file": "matchday-03.json"
+    },
+    {
+      "matchday": 4,
+      "file": "matchday-04.json"
+    },
+    {
+      "matchday": 5,
+      "file": "matchday-05.json"
+    },
+    {
+      "matchday": 6,
+      "file": "matchday-06.json"
+    },
+    {
+      "matchday": 7,
+      "file": "matchday-07.json"
+    },
+    {
+      "matchday": 8,
+      "file": "matchday-08.json"
+    },
+    {
+      "matchday": 9,
+      "file": "matchday-09.json"
+    },
+    {
+      "matchday": 10,
+      "file": "matchday-10.json"
+    },
+    {
+      "matchday": 11,
+      "file": "matchday-11.json"
+    },
+    {
+      "matchday": 12,
+      "file": "matchday-12.json"
+    }
+  ],
+  "totalMinutes": {
+    "player1": 340,
+    "player2": 340,
+    "player3": 340,
+    "player4": 340,
+    "player5": 340,
+    "player6": 350,
+    "player7": 350
+  },
+  "positionCounts": {
+    "player1": {
+      "Goalkeeper": 6,
+      "Defender": 7,
+      "Left Midfield": 7,
+      "Right Midfield": 7,
+      "Forward": 7
+    },
+    "player2": {
+      "Goalkeeper": 7,
+      "Defender": 7,
+      "Left Midfield": 7,
+      "Right Midfield": 6,
+      "Forward": 7
+    },
+    "player3": {
+      "Goalkeeper": 7,
+      "Defender": 7,
+      "Left Midfield": 7,
+      "Right Midfield": 7,
+      "Forward": 6
+    },
+    "player4": {
+      "Goalkeeper": 7,
+      "Defender": 6,
+      "Left Midfield": 7,
+      "Right Midfield": 7,
+      "Forward": 7
+    },
+    "player5": {
+      "Goalkeeper": 7,
+      "Defender": 7,
+      "Left Midfield": 6,
+      "Right Midfield": 7,
+      "Forward": 7
+    },
+    "player6": {
+      "Goalkeeper": 7,
+      "Defender": 7,
+      "Left Midfield": 7,
+      "Right Midfield": 7,
+      "Forward": 7
+    },
+    "player7": {
+      "Goalkeeper": 7,
+      "Defender": 7,
+      "Left Midfield": 7,
+      "Right Midfield": 7,
+      "Forward": 7
+    }
+  }
+}

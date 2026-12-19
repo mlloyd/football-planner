@@ -1,0 +1,131 @@
+{
+  "matchday": 10,
+  "quarterMinutes": 10,
+  "quarters": [
+    {
+      "number": 1,
+      "lineup": [
+        {
+          "player": "player5",
+          "position": "Goalkeeper"
+        },
+        {
+          "player": "player2",
+          "position": "Defender"
+        },
+        {
+          "player": "player1",
+          "position": "Left Midfield"
+        },
+        {
+          "player": "player6",
+          "position": "Right Midfield"
+        },
+        {
+          "player": "player7",
+          "position": "Forward"
+        }
+      ],
+      "substitutes": [
+        "player3",
+        "player4"
+      ]
+    },
+    {
+      "number": 2,
+      "lineup": [
+        {
+          "player": "player3",
+          "position": "Goalkeeper"
+        },
+        {
+          "player": "player1",
+          "position": "Defender"
+        },
+        {
+          "player": "player7",
+          "position": "Left Midfield"
+        },
+        {
+          "player": "player2",
+          "position": "Right Midfield"
+        },
+        {
+          "player": "player4",
+          "position": "Forward"
+        }
+      ],
+      "substitutes": [
+        "player5",
+        "player6"
+      ]
+    },
+    {
+      "number": 3,
+      "lineup": [
+        {
+          "player": "player2",
+          "position": "Goalkeeper"
+        },
+        {
+          "player": "player4",
+          "position": "Defender"
+        },
+        {
+          "player": "player6",
+          "position": "Left Midfield"
+        },
+        {
+          "player": "player5",
+          "position": "Right Midfield"
+        },
+        {
+          "player": "player3",
+          "position": "Forward"
+        }
+      ],
+      "substitutes": [
+        "player1",
+        "player7"
+      ]
+    },
+    {
+      "number": 4,
+      "lineup": [
+        {
+          "player": "player7",
+          "position": "Goalkeeper"
+        },
+        {
+          "player": "player5",
+          "position": "Defender"
+        },
+        {
+          "player": "player4",
+          "position": "Left Midfield"
+        },
+        {
+          "player": "player1",
+          "position": "Right Midfield"
+        },
+        {
+          "player": "player6",
+          "position": "Forward"
+        }
+      ],
+      "substitutes": [
+        "player2",
+        "player3"
+      ]
+    }
+  ],
+  "minutes": {
+    "player1": 30,
+    "player2": 30,
+    "player3": 20,
+    "player4": 30,
+    "player5": 30,
+    "player6": 30,
+    "player7": 30
+  }
+}

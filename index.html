@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#f5f7f5">
+    <title>Football matchday</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Football matchday home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>Matchday <span class="brand-light">scoreboard</span></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="save-status" id="save-status" role="status" aria-live="polite">Ready</span>
+        <button class="button button-outline" id="new-match" type="button">New match</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="matchday-panel">
+        <section class="page-intro" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">YOUR MATCH, AT A GLANCE</p>
+            <h1 id="page-title">Football matchday</h1>
+            <p class="intro-copy">Keep your score and reusable lineups together.</p>
+          </div>
+          <div class="match-tag"><span class="live-dot"></span> MATCH IN PROGRESS</div>
+        </section>
+
+        <section class="scoreboard" aria-label="Match score">
+          <article class="score-team" data-team-card="home">
+            <div class="team-heading">
+              <div class="team-badge" data-badge="home" aria-hidden="true">H</div>
+              <label class="sr-only" for="team-name">Team name</label>
+              <input class="team-name" id="team-name" data-team-name="home" maxlength="32" value="Team">
+              <span class="home-away">TEAM</span>
+            </div>
+            <div class="score-controls">
+              <button class="score-adjust" type="button" data-score-delta="-1" data-team="home" aria-label="Decrease Team score">−</button>
+              <label class="sr-only" for="home-score">Team score</label>
+              <input class="score-value" id="home-score" data-score-input="home" type="number" min="0" max="999" step="1" value="0" inputmode="numeric">
+              <button class="score-adjust score-add" type="button" data-score-delta="1" data-team="home" aria-label="Increase Team score">+</button>
+            </div>
+            <p class="score-hint">Tap + to score, or edit the number</p>
+          </article>
+          <div class="score-divider" aria-hidden="true"><span>VS</span></div>
+          <article class="score-team away-team" data-team-card="away">
+            <div class="team-heading">
+              <div class="team-badge" data-badge="away" aria-hidden="true">A</div>
+              <label class="sr-only" for="away-name">Opposition team name</label>
+              <input class="team-name" id="away-name" data-score-team-name="away" maxlength="32" value="Opposition">
+              <span class="home-away">OPPOSITION</span>
+            </div>
+            <div class="score-controls">
+              <button class="score-adjust" type="button" data-score-delta="-1" data-team="away" aria-label="Decrease Opposition score">−</button>
+              <label class="sr-only" for="away-score">Opposition score</label>
+              <input class="score-value" id="away-score" data-score-input="away" type="number" min="0" max="999" step="1" value="0" inputmode="numeric">
+              <button class="score-adjust score-add" type="button" data-score-delta="1" data-team="away" aria-label="Increase Opposition score">+</button>
+            </div>
+            <p class="score-hint">Tap + to score, or edit the number</p>
+          </article>
+        </section>
+
+        <section class="season-section" aria-labelledby="matchday-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">SAVED ROTATIONS</p>
+              <h2 id="matchday-title">Matchday rotations</h2>
+            </div>
+            <p class="section-note">Choose a matchday to load five-a-side positions and substitutes. Set your squad size under local player-name mapping.</p>
+          </div>
+          <div class="season-controls">
+            <label class="matchday-select-label" for="matchday-select">
+              Matchday
+              <select id="matchday-select" disabled></select>
+            </label>
+          </div>
+          <p class="season-status" id="matchday-status" role="status" aria-live="polite">Loading matchday rotations…</p>
+          <div id="selected-matchday" class="selected-matchday"></div>
+        </section>
+
+        <section class="local-mapping" aria-labelledby="mapping-title">
+          <details>
+            <summary id="mapping-title">Local player-name mapping</summary>
+            <p>Squad size saves automatically in this browser. Smaller squads use the lowest player numbers.</p>
+            <label class="matchday-select-label" for="squad-size">
+              Squad size
+              <select id="squad-size">
+                <option value="6">6 players</option>
+                <option value="7">7 players</option>
+                <option value="8" selected>8 players</option>
+              </select>
+            </label>
+            <p>Optional names are saved only in this browser when you select Save mapping. They are not sent to the site or included in the public rotation files.</p>
+            <form id="player-mapping-form">
+              <div id="player-mapping-fields" class="mapping-grid"></div>
+              <div class="mapping-actions">
+                <button class="button button-outline" type="submit">Save mapping</button>
+                <button class="button button-outline" id="clear-player-mapping" type="button">Clear mapping</button>
+                <span id="player-mapping-status" role="status" aria-live="polite">Names are optional.</span>
+              </div>
+            </form>
+          </details>
+        </section>
+      </section>
+
+      <footer class="page-footer">
+        <span class="footer-ball" aria-hidden="true">●</span>
+        Your match is saved in this browser. Player-name mapping stays in local browser storage.
+      </footer>
+    </main>
+  </body>
+</html>
